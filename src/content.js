@@ -100,6 +100,52 @@ export const flagship = {
   ],
 };
 
+// Interactive project sites, searchable from the ⌘K command menu.
+export const projectSites = [
+  {
+    name: 'otc-syco-bench',
+    hint: 'teen medication safety',
+    keywords: 'chatbot llm sycophancy otc dose stopping rules grader trust 2027 benchmark',
+    url: 'https://imspxrsh.github.io/otc-syco-bench/',
+  },
+  {
+    name: 'stew shortcut audit',
+    hint: 'eeg workload',
+    keywords: 'eeg stew workload classifiers leakage subject identity artefact audit',
+    url: 'https://imspxrsh.github.io/stew-shortcut-audit/',
+  },
+  {
+    name: 'thermal-headroom routing',
+    hint: 'robotics',
+    keywords: 'thr robot perception thermal throttling heat detector routing edge',
+    url: 'https://imspxrsh.github.io/thermal-headroom-routing/',
+  },
+  {
+    name: 'dark matter of clinical data',
+    hint: 'clinical ml',
+    keywords: 'mit critical data ehr health records representation identification',
+    url: 'https://criticaldata.github.io/Dark_Matter/',
+  },
+  {
+    name: 'visium pipeline sensitivity',
+    hint: 'spatial transcriptomics',
+    keywords: 'visium spatial domains pipelines ieee bigdata biology',
+    url: 'https://imspxrsh.github.io/visium-pipeline-sensitivity/',
+  },
+  {
+    name: 'marc',
+    hint: 'ai reasoning',
+    keywords: 'mathematical ai reasoning core constraint graph solver said laboratory',
+    url: 'https://saidlaboratory.github.io/MARC/',
+  },
+  {
+    name: 'substrate-coevolving dynamics',
+    hint: 'temporal ml',
+    keywords: 'scd substrate coevolving dynamics sequence model time series graph',
+    url: 'https://imspxrsh.github.io/SUBSTRATE-COEVOLVING-DYNAMICS-FOR-TEMPORAL-COMPUTATION/',
+  },
+];
+
 export const papers = [
   {
     date: 'nov 2026',

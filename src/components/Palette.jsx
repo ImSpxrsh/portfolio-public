@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { nav, profile } from '../content.js';
+import { nav, profile, projectSites } from '../content.js';
 import { lockScroll, scrollToTarget } from '../lib/motion.js';
 import { Arrow } from './ui.jsx';
 
@@ -18,6 +18,14 @@ function buildCommands(copyEmail) {
       label: item.label,
       hint: `0${i + 1}`,
       run: () => scrollToTarget(`#${item.id}`),
+    })),
+    ...projectSites.map((p) => ({
+      group: 'projects',
+      label: p.name,
+      hint: p.hint,
+      keywords: `project site ${p.keywords}`,
+      run: open(p.url),
+      ext: true,
     })),
     { group: 'actions', label: 'copy email address', hint: profile.email, run: copyEmail },
     { group: 'actions', label: 'write an email', hint: 'mailto', run: () => (window.location.href = `mailto:${profile.email}`) },
@@ -55,7 +63,11 @@ export function Palette() {
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return commands;
-    return commands.filter((c) => `${c.group} ${c.label} ${c.hint}`.toLowerCase().includes(q));
+    const words = q.split(/\s+/);
+    return commands.filter((c) => {
+      const text = `${c.group} ${c.label} ${c.hint} ${c.keywords ?? ''}`.toLowerCase();
+      return words.every((w) => text.includes(w));
+    });
   }, [commands, query]);
 
   useEffect(() => {
@@ -126,7 +138,7 @@ export function Palette() {
               ref={inputRef}
               className="palette__input"
               value={query}
-              placeholder="jump to a section or run a command…"
+              placeholder="search projects, jump to a section, or run a command…"
               role="combobox"
               aria-expanded="true"
               aria-controls="palette-list"
