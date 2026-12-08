@@ -107,6 +107,11 @@ export function Palette() {
     return () => clearTimeout(id);
   }, [toast]);
 
+  // Keep the highlighted command visible when moving with the arrow keys.
+  useEffect(() => {
+    if (open) document.getElementById(`cmd-${index}`)?.scrollIntoView({ block: 'nearest' });
+  }, [index, open]);
+
   const run = (cmd) => {
     setOpen(false);
     // Let the menu close (and scrolling unlock) before jumping.
@@ -151,7 +156,7 @@ export function Palette() {
             />
             <kbd className="palette__esc">esc</kbd>
           </div>
-          <ul className="palette__list" id="palette-list" role="listbox">
+          <ul className="palette__list" id="palette-list" role="listbox" data-lenis-prevent>
             {results.length === 0 && <li className="palette__empty label">no matches</li>}
             {results.map((cmd, i) => {
               const header = cmd.group !== lastGroup ? cmd.group : null;
