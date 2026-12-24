@@ -15,6 +15,7 @@ export const profile = {
     github: 'https://github.com/ImSpxrsh',
     instagram: 'https://www.instagram.com/sparshwyd/',
     research: 'https://sites.mit.edu/sparsh/',
+    papers: 'https://web.mit.edu/sparshr/',
     publications: 'https://sites.mit.edu/sparsh/publications/',
     blog: 'https://sites.mit.edu/sparsh/blog/',
     mantis: 'https://mantis.csail.mit.edu/',

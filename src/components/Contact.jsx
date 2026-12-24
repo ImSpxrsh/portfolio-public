@@ -209,6 +209,7 @@ export function Contact() {
           <ExtLink href={profile.links.instagram}>instagram <Arrow /></ExtLink>
           <ExtLink href={profile.links.github}>github <Arrow /></ExtLink>
           <ExtLink href={profile.links.research}>research site <Arrow /></ExtLink>
+          <ExtLink href={profile.links.papers}>mit.edu/sparshr <Arrow /></ExtLink>
         </div>
         <div>
           <span className="label label--dim">work</span>
