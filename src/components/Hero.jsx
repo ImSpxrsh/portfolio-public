@@ -259,8 +259,8 @@ export function Hero({ ready }) {
             </div>
           </div>
           <p className="hero__bio">
-            I study how AI systems fail and how to test them, from models trained on clinical data
-            to multi-agent systems and robots.
+            I'm Sparsh Roy, a student researcher studying how AI systems fail, from clinical AI and EEG
+            to spatial transcriptomics, evaluation and reproducibility.
           </p>
           <a
             className="hero__scroll label"
