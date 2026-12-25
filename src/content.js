@@ -13,6 +13,8 @@ export const profile = {
   links: {
     linkedin: 'https://linkedin.com/in/roysparsh',
     github: 'https://github.com/ImSpxrsh',
+    orcid: 'https://orcid.org/0009-0004-5965-9368',
+    scholar: 'https://scholar.google.com/citations?user=HfEbSvcAAAAJ',
     instagram: 'https://www.instagram.com/sparshwyd/',
     research: 'https://sites.mit.edu/sparsh/',
     papers: 'https://web.mit.edu/sparshr/',
@@ -104,6 +106,12 @@ export const flagship = {
 // Interactive project sites, searchable from the ⌘K command menu.
 export const projectSites = [
   {
+    name: 'calibmi — EEG foundation-model audit',
+    hint: 'IEEE Big Data',
+    keywords: 'eeg motor imagery foundation model calibration auditing kevin zhou',
+    url: 'https://sites.mit.edu/calibmi/',
+  },
+  {
     name: 'otc-syco-bench',
     hint: 'teen medication safety',
     keywords: 'chatbot llm sycophancy otc dose stopping rules grader trust 2027 benchmark',
@@ -113,7 +121,7 @@ export const projectSites = [
     name: 'stew shortcut audit',
     hint: 'eeg workload',
     keywords: 'eeg stew workload classifiers leakage subject identity artefact audit',
-    url: 'https://imspxrsh.github.io/stew-shortcut-audit/',
+    url: 'https://sites.mit.edu/stewaudit/',
   },
   {
     name: 'thermal-headroom routing',
@@ -131,7 +139,7 @@ export const projectSites = [
     name: 'visium pipeline sensitivity',
     hint: 'spatial transcriptomics',
     keywords: 'visium spatial domains pipelines ieee bigdata biology',
-    url: 'https://imspxrsh.github.io/visium-pipeline-sensitivity/',
+    url: 'https://sites.mit.edu/visiumsensitivity/',
   },
   {
     name: 'marc',
@@ -148,6 +156,26 @@ export const projectSites = [
 ];
 
 export const papers = [
+  {
+    date: 'dec 2026',
+    title: 'Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections',
+    venue: 'IEEE Big Data · accepted',
+    field: 'spatial transcriptomics',
+    abstract:
+      'Compares 30 defensible spatial transcriptomics pipelines. In the same mouse-brain section they recover 8–23 expression-derived domains, demonstrating sensitivity to analytical choices.',
+    url: 'https://arxiv.org/abs/2612.13346',
+    projectUrl: 'https://sites.mit.edu/visiumsensitivity/',
+  },
+  {
+    date: 'dec 2026',
+    title: 'Rest, Identity, or Artefact? Auditing What EEG Workload Classifiers Learn on STEW',
+    venue: 'ICPRAM 2027 · accepted',
+    field: 'eeg workload',
+    abstract:
+      'Audits subject leakage, identity and artefact-prone shortcuts in EEG workload classification. Moving from random windows to held-out subjects reduces accuracy by 6–17 percentage points.',
+    url: 'https://arxiv.org/abs/2612.40910',
+    projectUrl: 'https://sites.mit.edu/stewaudit/',
+  },
   {
     date: 'nov 2026',
     title: 'The Dark Matter of Clinical Data',
@@ -177,12 +205,13 @@ export const papers = [
   },
   {
     date: 'sep 2026',
-    title: 'Matched-Input Estimates Differ in Sign Across Architectures',
+    title: 'Matched-Input Estimates Differ in Sign Across Architectures: Auditing EEG Foundation Models on Motor Imagery',
     venue: 'IEEE Big Data · accepted',
     field: 'eeg foundation models',
     abstract:
-      'Audits EEG foundation models under a validation-locked protocol and shows that matched-input estimates can change sign across supervised architectures.',
+      'Kevin Zhou and Sparsh Roy audit EEG foundation models under a validation-locked protocol and show that matched-input estimates can change sign across supervised architectures. The earlier arXiv version is titled Beyond Model Rankings: Auditing EEG Foundation Models on Motor Imagery.',
     url: 'https://arxiv.org/abs/2609.23924',
+    projectUrl: 'https://sites.mit.edu/calibmi/',
   },
   {
     date: 'aug 2026',

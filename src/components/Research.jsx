@@ -144,9 +144,16 @@ export function Research() {
               <div className="paper__body" id={`paper-${i}`}>
                 <div className="paper__inner">
                   <p>{paper.abstract}</p>
-                  <ExtLink className="label paper__link" href={paper.url}>
-                    read paper <Arrow />
-                  </ExtLink>
+                  <div className="paper__link" style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', alignItems: 'flex-start' }}>
+                    <ExtLink className="label" href={paper.url}>
+                      read paper <Arrow />
+                    </ExtLink>
+                    {paper.projectUrl && (
+                      <ExtLink className="label" href={paper.projectUrl}>
+                        project website <Arrow />
+                      </ExtLink>
+                    )}
+                  </div>
                 </div>
               </div>
             </div>

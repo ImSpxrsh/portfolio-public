@@ -214,6 +214,8 @@ export function Contact() {
         <div>
           <span className="label label--dim">work</span>
           <ExtLink href={profile.links.publications}>publications <Arrow /></ExtLink>
+          <ExtLink href={profile.links.orcid}>ORCID <Arrow /></ExtLink>
+          <ExtLink href={profile.links.scholar}>Google Scholar <Arrow /></ExtLink>
           <ExtLink href={profile.links.aidsense}>aidsense <Arrow /></ExtLink>
         </div>
         <div>
