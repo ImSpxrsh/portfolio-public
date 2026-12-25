@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sparshroy.com/sitemap.xml
+Sitemap: https://www.sparshroy.com/sitemap.xml
